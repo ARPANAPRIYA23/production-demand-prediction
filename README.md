@@ -1,4 +1,4 @@
-# 📈 Production Demand Prediction System
+# Production Demand Prediction System
 
 ## About the Project
 
